@@ -1,0 +1,22 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#card {
+  width: 90%;
+  max-width: 300px;
+  height: 200px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+}
+
+.hidden {
+  display: none;
+}
